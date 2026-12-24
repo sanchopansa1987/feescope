@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T05:54:27Z",
+  "generated_at": "2026-12-24T15:37:45Z",
   "symbols": {
     "ETH": {
       "venues": {
         "okx": {
-          "rate": 0.0001,
+          "rate": 7.19159055292e-05,
           "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -24.9286,
-          "net_apr_long": -48.0714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 8.1928,
+          "net_apr_short": -28.3072,
+          "net_apr_long": -44.6928,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 27,
@@ -23,7 +23,7 @@
           "apr": 11.5714,
           "net_apr_short": -32.2286,
           "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 27,
@@ -32,26 +32,26 @@
           }
         },
         "hyperliquid": {
-          "rate": -1.02792e-05,
+          "rate": 6.109e-06,
           "interval_h": 1.0,
-          "apr": -8.6111,
-          "net_apr_short": -34.1611,
-          "net_apr_long": -16.9389,
-          "settled_at": "2026-12-15T01:00:00Z",
+          "apr": 5.4972,
+          "net_apr_short": -20.0528,
+          "net_apr_long": -31.0472,
+          "settled_at": "2026-12-15T11:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 26,
             "total_days": 30,
-            "score": 0.1333
+            "score": 0.8667
           }
         },
         "gateio": {
-          "rate": 7.41e-05,
+          "rate": 6.87e-05,
           "interval_h": 8.0,
-          "apr": 8.4519,
-          "net_apr_short": -28.0481,
-          "net_apr_long": -44.9519,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 7.8126,
+          "net_apr_short": -28.6874,
+          "net_apr_long": -44.3126,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 22,
@@ -65,7 +65,7 @@
           "apr": 11.5714,
           "net_apr_short": -32.2286,
           "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 20,
@@ -88,7 +88,7 @@
         "hyperliquid": {
           "positive_days": 26,
           "total_days": 30,
-          "score": 0.1333
+          "score": 0.8667
         },
         "gateio": {
           "positive_days": 22,
@@ -105,26 +105,26 @@
     "BTC": {
       "venues": {
         "okx": {
-          "rate": 6.48137298068e-05,
+          "rate": 3.07730378773e-05,
           "interval_h": 8.0,
-          "apr": 7.3548,
-          "net_apr_short": -29.1452,
-          "net_apr_long": -43.8548,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 3.427,
+          "net_apr_short": -33.073,
+          "net_apr_long": -39.927,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 25,
+            "positive_days": 26,
             "total_days": 30,
-            "score": 0.8333
+            "score": 0.8667
           }
         },
         "mexc": {
-          "rate": 0.0001,
+          "rate": 9.4e-05,
           "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -32.2286,
-          "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 10.8408,
+          "net_apr_short": -32.9592,
+          "net_apr_long": -54.6408,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 27,
@@ -133,26 +133,26 @@
           }
         },
         "hyperliquid": {
-          "rate": 1.06121e-05,
+          "rate": 1.25e-05,
           "interval_h": 1.0,
-          "apr": 9.7419,
-          "net_apr_short": -15.8081,
-          "net_apr_long": -35.2919,
-          "settled_at": "2026-12-15T01:00:00Z",
+          "apr": 11.5719,
+          "net_apr_short": -13.9781,
+          "net_apr_long": -37.1219,
+          "settled_at": "2026-12-15T11:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 25,
+            "positive_days": 26,
             "total_days": 30,
-            "score": 0.8333
+            "score": 0.8667
           }
         },
         "gateio": {
-          "rate": 1.29e-05,
+          "rate": 6.36e-05,
           "interval_h": 8.0,
-          "apr": 1.4226,
-          "net_apr_short": -35.0774,
-          "net_apr_long": -37.9226,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 7.2122,
+          "net_apr_short": -29.2878,
+          "net_apr_long": -43.7122,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 24,
@@ -161,12 +161,12 @@
           }
         },
         "bitget": {
-          "rate": 0.0001,
+          "rate": 7.8e-05,
           "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -32.2286,
-          "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 8.916,
+          "net_apr_short": -34.884,
+          "net_apr_long": -52.716,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 20,
@@ -177,9 +177,9 @@
       },
       "stability": {
         "okx": {
-          "positive_days": 25,
+          "positive_days": 26,
           "total_days": 30,
-          "score": 0.8333
+          "score": 0.8667
         },
         "mexc": {
           "positive_days": 27,
@@ -187,9 +187,9 @@
           "score": 0.9
         },
         "hyperliquid": {
-          "positive_days": 25,
+          "positive_days": 26,
           "total_days": 30,
-          "score": 0.8333
+          "score": 0.8667
         },
         "gateio": {
           "positive_days": 24,
@@ -206,26 +206,26 @@
     "SOL": {
       "venues": {
         "okx": {
-          "rate": 0.0001,
+          "rate": 8.66357552299e-05,
           "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -24.9286,
-          "net_apr_long": -48.0714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 9.9507,
+          "net_apr_short": -26.5493,
+          "net_apr_long": -46.4507,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 28,
+            "positive_days": 29,
             "total_days": 30,
-            "score": 0.9333
+            "score": 0.9667
           }
         },
         "mexc": {
-          "rate": 0.0001,
+          "rate": 8.7e-05,
           "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -32.2286,
-          "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 9.9946,
+          "net_apr_short": -33.8054,
+          "net_apr_long": -53.7946,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 28,
@@ -234,17 +234,17 @@
           }
         },
         "hyperliquid": {
-          "rate": -1.06718e-05,
+          "rate": 1.09612e-05,
           "interval_h": 1.0,
-          "apr": -8.9249,
-          "net_apr_short": -34.4749,
-          "net_apr_long": -16.6251,
-          "settled_at": "2026-12-15T01:00:00Z",
+          "apr": 10.0781,
+          "net_apr_short": -15.4719,
+          "net_apr_long": -35.6281,
+          "settled_at": "2026-12-15T11:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 24,
+            "positive_days": 17,
             "total_days": 30,
-            "score": 0.2
+            "score": 0.5667
           }
         },
         "gateio": {
@@ -253,7 +253,7 @@
           "apr": 11.5714,
           "net_apr_short": -24.9286,
           "net_apr_long": -48.0714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 25,
@@ -262,25 +262,25 @@
           }
         },
         "bitget": {
-          "rate": -2.2e-05,
+          "rate": 1.7e-05,
           "interval_h": 8.0,
-          "apr": -2.3802,
-          "net_apr_short": -46.1802,
-          "net_apr_long": -41.4198,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 1.8789,
+          "net_apr_short": -41.9211,
+          "net_apr_long": -45.6789,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 17,
             "total_days": 20,
-            "score": 0.15
+            "score": 0.85
           }
         }
       },
       "stability": {
         "okx": {
-          "positive_days": 28,
+          "positive_days": 29,
           "total_days": 30,
-          "score": 0.9333
+          "score": 0.9667
         },
         "mexc": {
           "positive_days": 28,
@@ -288,9 +288,9 @@
           "score": 0.9333
         },
         "hyperliquid": {
-          "positive_days": 24,
+          "positive_days": 17,
           "total_days": 30,
-          "score": 0.2
+          "score": 0.5667
         },
         "gateio": {
           "positive_days": 25,
@@ -300,7 +300,7 @@
         "bitget": {
           "positive_days": 17,
           "total_days": 20,
-          "score": 0.15
+          "score": 0.85
         }
       }
     },
@@ -312,12 +312,12 @@
           "apr": 11.5714,
           "net_apr_short": -24.9286,
           "net_apr_long": -48.0714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 25,
+            "positive_days": 26,
             "total_days": 30,
-            "score": 0.8333
+            "score": 0.8667
           }
         },
         "mexc": {
@@ -326,35 +326,35 @@
           "apr": 11.5714,
           "net_apr_short": -32.2286,
           "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 26,
+            "positive_days": 27,
             "total_days": 30,
-            "score": 0.8667
+            "score": 0.9
           }
         },
         "hyperliquid": {
-          "rate": -1.40386e-05,
+          "rate": -8.2974e-06,
           "interval_h": 1.0,
-          "apr": -11.5718,
-          "net_apr_short": -37.1218,
-          "net_apr_long": -13.9782,
-          "settled_at": "2026-12-15T01:00:00Z",
+          "apr": -7.0107,
+          "net_apr_short": -32.5607,
+          "net_apr_long": -18.5393,
+          "settled_at": "2026-12-15T11:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 1,
+            "positive_days": 5,
             "total_days": 30,
-            "score": 0.9667
+            "score": 0.8333
           }
         },
         "gateio": {
-          "rate": 6.39e-05,
+          "rate": 8.18e-05,
           "interval_h": 8.0,
-          "apr": 7.2474,
-          "net_apr_short": -29.2526,
-          "net_apr_long": -43.7474,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 9.3701,
+          "net_apr_short": -27.1299,
+          "net_apr_long": -45.8701,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 25,
@@ -368,7 +368,7 @@
           "apr": 11.5714,
           "net_apr_short": -32.2286,
           "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 18,
@@ -379,19 +379,19 @@
       },
       "stability": {
         "okx": {
-          "positive_days": 25,
-          "total_days": 30,
-          "score": 0.8333
-        },
-        "mexc": {
           "positive_days": 26,
           "total_days": 30,
           "score": 0.8667
         },
-        "hyperliquid": {
-          "positive_days": 1,
+        "mexc": {
+          "positive_days": 27,
           "total_days": 30,
-          "score": 0.9667
+          "score": 0.9
+        },
+        "hyperliquid": {
+          "positive_days": 5,
+          "total_days": 30,
+          "score": 0.8333
         },
         "gateio": {
           "positive_days": 25,
@@ -408,12 +408,26 @@
     "DOT": {
       "venues": {
         "okx": {
-          "rate": 0.0001,
+          "rate": 7.33985569852e-05,
           "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -24.9286,
-          "net_apr_long": -48.0714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 8.3686,
+          "net_apr_short": -28.1314,
+          "net_apr_long": -44.8686,
+          "settled_at": "2026-12-24T08:00:00Z",
+          "mark_price": null,
+          "stability": {
+            "positive_days": 12,
+            "total_days": 30,
+            "score": 0.4
+          }
+        },
+        "mexc": {
+          "rate": 9.1e-05,
+          "interval_h": 8.0,
+          "apr": 10.4774,
+          "net_apr_short": -33.3226,
+          "net_apr_long": -54.2774,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 11,
@@ -421,32 +435,18 @@
             "score": 0.3667
           }
         },
-        "mexc": {
-          "rate": 0.0001,
-          "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -32.2286,
-          "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
-          "mark_price": null,
-          "stability": {
-            "positive_days": 10,
-            "total_days": 30,
-            "score": 0.3333
-          }
-        },
         "hyperliquid": {
-          "rate": -2.42486e-05,
+          "rate": -2.09975e-05,
           "interval_h": 1.0,
-          "apr": -19.1375,
-          "net_apr_short": -44.6875,
-          "net_apr_long": -6.4125,
-          "settled_at": "2026-12-15T01:00:00Z",
+          "apr": -16.8014,
+          "net_apr_short": -42.3514,
+          "net_apr_long": -8.7486,
+          "settled_at": "2026-12-15T11:00:00Z",
           "mark_price": null,
           "stability": {
-            "positive_days": 12,
+            "positive_days": 13,
             "total_days": 30,
-            "score": 0.6
+            "score": 0.5667
           }
         },
         "gateio": {
@@ -455,7 +455,7 @@
           "apr": 11.5714,
           "net_apr_short": -24.9286,
           "net_apr_long": -48.0714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 15,
@@ -464,12 +464,12 @@
           }
         },
         "bitget": {
-          "rate": 0.0001,
+          "rate": 7.2e-05,
           "interval_h": 8.0,
-          "apr": 11.5714,
-          "net_apr_short": -32.2286,
-          "net_apr_long": -55.3714,
-          "settled_at": "2026-12-24T00:00:00Z",
+          "apr": 8.2028,
+          "net_apr_short": -35.5972,
+          "net_apr_long": -52.0028,
+          "settled_at": "2026-12-24T08:00:00Z",
           "mark_price": null,
           "stability": {
             "positive_days": 17,
@@ -480,19 +480,19 @@
       },
       "stability": {
         "okx": {
+          "positive_days": 12,
+          "total_days": 30,
+          "score": 0.4
+        },
+        "mexc": {
           "positive_days": 11,
           "total_days": 30,
           "score": 0.3667
         },
-        "mexc": {
-          "positive_days": 10,
-          "total_days": 30,
-          "score": 0.3333
-        },
         "hyperliquid": {
-          "positive_days": 12,
+          "positive_days": 13,
           "total_days": 30,
-          "score": 0.6
+          "score": 0.5667
         },
         "gateio": {
           "positive_days": 15,
